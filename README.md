@@ -47,6 +47,10 @@ jupyter lab
 
 Then open `ProbLog.ipynb` from the Jupyter interface.
 
+## 🎥 Demo
+
+[![Watch Demo](https://youtu.be/7_icflyctk8)
+
 ## Extending This Project
 
 - Add new probabilistic logic examples
